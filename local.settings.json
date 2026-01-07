@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+
+    "EmployeeApi:BaseUrl": "https://localhost:7069",
+
+    "ConnectionStrings:LeaveDb": "Server=(localdb)\\MSSQLLocalDB;Database=LeaveDatabase;Trusted_Connection=True;"
+  }
+}
