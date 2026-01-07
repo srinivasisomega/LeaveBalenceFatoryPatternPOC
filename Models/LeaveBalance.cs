@@ -8,7 +8,7 @@ namespace LeaveBalenceFatoryPatternPOC.Models
 {
     public class LeaveBalance
     {
-        [Key] // ✅ Explicit PK
+        [Key] 
         public int EmployeeId { get; set; }
 
         public decimal Acquired { get; set; }
